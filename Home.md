@@ -44,7 +44,7 @@ Donde val f es de tipo Double => Double debido a que recibe un valor de tipo Dou
 
 ![image](https://github.com/user-attachments/assets/26a1039a-cf89-42f2-8bd9-6c0305f8c276)
 
-val f: Double => Double = (x: Double) => 1 / (1 + x * x)
+`val f: Double => Double = (x: Double) => 1 / (1 + x * x)`
 
 a y b tomaran los límites de la integral, por tanto:
 
@@ -100,9 +100,52 @@ Por tanto la funcion 1 / (1 + x*x) es igual a 0.783333 y tiene un margen de erro
 
 ## Ejemplos Practicos
 
+![image](https://github.com/user-attachments/assets/8c6bd623-3d33-4fc0-b731-d6e94b28ed78)
 
+* Función: -x*x + 8*x - 12
+* Limites: a = 3; b = 5
+* Valor Obtenido: 7.33
+* Valor Esperado: 7.33
+* Margen de error: 0.00
 
+![image](https://github.com/user-attachments/assets/1daa805e-0220-4b66-aad1-d84979ac3ca3)
 
+* Función: 3*x*x
+* Limites: a = 0; b = 2
+* Valor Obtenido: 8.0
+* Valor Esperado: 8
+* Margen de error: 0.00
 
+![image](https://github.com/user-attachments/assets/ec6ca733-6b00-48f7-8134-30c34e16fd88)
+
+* Función: x + 2*x*x - x*x*x + 5*x*x*x*x
+* Limites: a = -1; b = 1
+* Valor Obtenido: 4.6666
+* Valor Esperado: 3.3333
+* Margen de error: 1.3333
+
+![image](https://github.com/user-attachments/assets/dffa78b2-b2b2-4e65-a6cf-7d0989a15f37)
+
+* Función: (2*x + 1)/(x*x + x)
+* Limites: a = 1; b = 2
+* Valor Obtenido: 1.09999
+* Valor Esperado: 1.09861
+* Margen de error: 0.001389
+
+![image](https://github.com/user-attachments/assets/f815463d-c5fa-4487-b26e-e4e420ea942d)
+
+* Función: Math.pow(Math.E, x) 
+* Limites: a = 0; b = 1
+* Valor Obtenido: 1.71886
+* Valor Esperado: 1.71828
+* Margen de error: 0.000581
+
+![image](https://github.com/user-attachments/assets/4c3f0ba7-5b6b-4779-b5f5-3b0270d53a2f)
+
+* Función: 1/(Math.sqrt(x - 1))
+* Limites: a = 2; b = 3
+* Valor Obtenido: 0.828848
+* Valor Esperado: 0.828427
+* Margen de error: 0.00042185
 
 
