@@ -1,6 +1,6 @@
 # Funciones de Orden Superior - Simpson 1/3
 
-Uno de los métodos de integración numérica como Simpson 1/3 es útil cuando no es posible calcular la integral de forma analítica. Se basa en la aproximación de la función por un polinomio de segundo grado. Este método establece lo siguiente:
+Uno de los métodos de integración numérica como **Simpson 1/3** es útil cuando no es posible calcular la integral de forma analítica. Se basa en la aproximación de la función por un polinomio de segundo grado. Este método establece lo siguiente:
 
 ![image](https://github.com/user-attachments/assets/4906200e-53bd-4f81-91c7-7b61fd59c8fd)
 
@@ -10,19 +10,19 @@ En donde:
 
 Teniendo en cuenta esto, es importante tomar en cuenta antes de llevarla a código:
 1. El tipo de dato que devolverá la función
-* Por la naturaleza de este método numérico es posible deducir que va a devolver un número real, por lo tanto, Double.
+* Por la naturaleza de este método numérico es posible deducir que va a devolver un número real, por lo tanto, **Double**.
 2. ¿Cuáles son los parámetros que recibe la función? 
-* Los datos que recibe son una función de tipo Double => Double, junto con los parámetros a y b, que acompañan a la función siendo de tipo Double.
+* Los datos que recibe son una **función de tipo Double => Double**, junto con los **parámetros a y b** (Limites), que acompañan a la función siendo de tipo **Double**.
 
-Con esto podemos definir la función a la cual se le da el nombre de `integracion`:
+* Con esto podemos definir la función a la cual se le da el nombre de `integracion`:
 
 `def integracion (f:(Double => Double), a: Double, b: Double): Double`
 
-Por consiguiente, su cuerpo va a ser el método Simpson 1/3, donde tenemos que calcular la media para su posterior uso, por tanto:
+* Por consiguiente, su cuerpo va a ser el método Simpson 1/3, donde tenemos que **calcular la media** para su posterior uso:
 
 `val (media: Double) = (a + b) / 2`
 
-Por último, el cálculo del método numérico:
+* Por último, el cálculo del método numérico:
 
 `(b - a) * ((f(a) + 4 * f(media) + f(b)) / 6)`
 
@@ -38,7 +38,7 @@ Por último, el cálculo del método numérico:
 
 `val f: Double => Double = (x: Double) => (Función a ser enviada)`
 
-Donde `val f` es de tipo Double => Double debido a que recibe un valor de tipo Double, en este caso `x`. Devuelve el cálculo de la función que va a ser ingresada, el cual también es de tipo Double. Para comprender el procedimiento es importante tomar en cuenta que `x` va a ser reemplazado por cada uno de los valores de la función `integracion`
+Donde `val f` es de **tipo Double => Double** debido a que recibe un valor de tipo Double, en este caso `x`. Devuelve el cálculo de la función que va a ser ingresada, el cual también es de tipo Double. Para comprender el procedimiento es importante tomar en cuenta que `x` va a ser reemplazado por cada uno de los valores de la función `integracion`
 
 ## Ejemplo
 
@@ -50,15 +50,15 @@ Donde `val f` es de tipo Double => Double debido a que recibe un valor de tipo D
 
 `a = 0; b = 1`
 
-Con ellos calculamos la media:
+* Con ellos calculamos la media:
 
 `0 + 1 / 2 = 0.5`
 
-Ingresamos los datos en el cuerpo de la funcion `integracion`:
+* Ingresamos los datos en el cuerpo de la función `integracion`:
 
   `(1 - 0) * ((f(0) + 4 * f(0.5) + f(1)) / 6)`
 
-En esto momento son enviados los resultados hacia la función que hara cada uno de los cálculos, estos son `f(0)`, `f(0.5)`, `f(1)`. 
+* Son enviados los resultados hacia la función que hara cada uno de los cálculos, estos son `f(0)`, `f(0.5)`, `f(1)`. 
 
 `val f: Double => Double = (x: Double) => 1 / (1 + 0 * 0) = 1`
 
@@ -66,11 +66,11 @@ En esto momento son enviados los resultados hacia la función que hara cada uno 
 
 `val f: Double => Double = (x: Double) => 1 / (1 + 1 * 1) = 0.5`
 
-Ya calculados estos valores serán devueltos para el paso final:
+* Estos valores serán devueltos para el paso final:
 
 `(1 - 0) * ((1 + 4 * 0.8 + 0.5) / 6) = 0.783333`
 
-La función devuelve el resultado que en este caso es 0.783333.
+La función devuelve el resultado que en este caso es **0.783333**.
 
 ### Margen de Error
 
@@ -78,25 +78,25 @@ Existen casos donde puede existir un margen de error, por ello tener una funció
 
 ![image](https://github.com/user-attachments/assets/0e5c7d8a-5034-4fad-8ce3-b6b9dd289536)
 
-Sabemos que la función `integracion` devuelve Double por tanto es deducible que los parámetros enviados serán de este mismo tipo.
+La función `integracion` devuelve Double por tanto es deducible que los parámetros enviados serán de este mismo tipo.
 
-* Transformando a codigo:
+* Codigo:
 
 `def error (valObtenido : Double, valEsperado: Double) : Double = (valEsperado - valObtenido).abs`
 
 Donde `abs` es un método que ejerce el valor absoluto al resultado final.
 
-Definimos los valores para la ejecución de la función `error`
+Se definen los valores para la ejecución de la función `error`
 
 `val valEsperado = valor`
 
 `val valObtenido = integracion(parametros)`
 
-Y ejecutamos la funcion, donde el valor esperado es igual a 0.785398
+Se ejecuta la función, donde el valor esperado es igual a **0.785398**.
 
 `error(valObtenido, valEsperado)`
 
-Por tanto la funcion 1 / (1 + x*x) es igual a 0.783333 y tiene un margen de error de 0.00206 respectivamente de la resta 0.785398
+Por tanto, la función 1 / (1 + x*x) es igual a **0.783333** y tiene un margen de error de **0.00206** respectivamente de la resta con **0.785398**.
 
 ## Ejemplos Practicos
 
@@ -150,17 +150,21 @@ Por tanto la funcion 1 / (1 + x*x) es igual a 0.783333 y tiene un margen de erro
 
 ## Codigo 
 
-def integracion(f: (Double => Double), a: Double, b: Double): Double = {
-  val (media: Double) = (a + b) / 2
-  (b - a) * ((f(a) + 4 * f(media) + f(b)) / 6)
-}
+`def integracion(f: (Double => Double), a: Double, b: Double): Double = {`
 
-val f: Double => Double = (x: Double) => 1/(Math.sqrt(x - 1))
+  `val (media: Double) = (a + b) / 2`
 
-def error (x : Double, y: Double) : Double = (x - y).abs
+  `(b - a) * ((f(a) + 4 * f(media) + f(b)) / 6)`
 
-val valEsperado = 0.828427
-val valObtenido = integracion(f, 2, 3)
+`}`
 
-error(valObtenido, valEsperado)
+`val f: Double => Double = (x: Double) => 1/(Math.sqrt(x - 1))`
+
+`def error (x : Double, y: Double) : Double = (x - y).abs`
+
+`val valEsperado = 0.828427`
+
+`val valObtenido = integracion(f, 2, 3)`
+
+`error(valObtenido, valEsperado)`
 
