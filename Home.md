@@ -8,7 +8,7 @@ En donde:
 
 ![image](https://github.com/user-attachments/assets/48a6a16d-df3c-430a-9987-74eca0bef559)
 
-Teniendo en cuenta esto, es importante tomar en cuenta antes de llevarla a código:
+**Puntos Importantes**
 1. El tipo de dato que devolverá la función
 * Por la naturaleza de este método numérico es posible deducir que va a devolver un número real, por lo tanto, **Double**.
 2. ¿Cuáles son los parámetros que recibe la función? 
