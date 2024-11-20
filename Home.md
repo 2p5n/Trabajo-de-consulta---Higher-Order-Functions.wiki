@@ -48,15 +48,15 @@ val f: Double => Double = (x: Double) => 1 / (1 + x * x)
 
 a y b tomaran los límites de la integral, por tanto:
 
-a = 0; b = 1
+`a = 0; b = 1`
 
 Con ellos calculamos la media:
 
-0 + 1 / 2 = 0.5
+`0 + 1 / 2 = 0.5`
 
 Ingresamos los datos en el cuerpo de la funcion _integracion_:
 
-  (1 - 0) * ((f(0) + 4 * f(0.5) + f(1)) / 6)
+  `(1 - 0) * ((f(0) + 4 * f(0.5) + f(1)) / 6)`
 
 En esto momento son enviados los resultados hacia la función que hara cada uno de los cálculos, estos son f(1), f(0.5), f(0). 
 
@@ -68,7 +68,7 @@ En esto momento son enviados los resultados hacia la función que hara cada uno 
 
 Ya calculados estos valores serán devueltos para el paso final:
 
-(1 - 0) * ((1 + 4 * 0.8 + 0.5) / 6) = 0.783333
+`(1 - 0) * ((1 + 4 * 0.8 + 0.5) / 6) = 0.783333`
 
 La función devuelve el resultado que en este caso es 0.783333.
 
