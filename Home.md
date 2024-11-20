@@ -42,7 +42,7 @@ Donde val f es de tipo Double => Double debido a que recibe un valor de tipo Dou
 
 ## Ejemplo
 
-![image](https://github.com/user-attachments/assets/c73dc6c4-c721-435b-a03c-6c59a5761b21)
+![image](https://github.com/user-attachments/assets/26a1039a-cf89-42f2-8bd9-6c0305f8c276)
 
 val f: Double => Double = (x: Double) => 1 / (1 + x * x)
 
