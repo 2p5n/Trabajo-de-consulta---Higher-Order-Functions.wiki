@@ -10,15 +10,15 @@ En donde:
 
 **Puntos Importantes**
 1. El tipo de dato que devolverá la función
-* Por la naturaleza de este método numérico es posible deducir que va a devolver un número real, por lo tanto, **Double**.
+* Por la naturaleza de este método numérico se deduce que devuelve un número real, por lo tanto, **Double**.
 2. ¿Cuáles son los parámetros que recibe la función? 
 * Los datos que recibe son una **función de tipo Double => Double**, junto con los **parámetros a y b** (Limites), que acompañan a la función siendo de tipo **Double**.
 
-* Con esto podemos definir la función a la cual se le da el nombre de `integracion`:
+* Con esto se define la función a la cual se nombra `integracion`:
 
 `def integracion (f:(Double => Double), a: Double, b: Double): Double`
 
-* Por consiguiente, su cuerpo va a ser el método Simpson 1/3, donde tenemos que **calcular la media** para su posterior uso:
+* Por consiguiente, su cuerpo es el método Simpson 1/3, donde es necesario el **calculo de la media** para su posterior uso:
 
 `val (media: Double) = (a + b) / 2`
 
@@ -26,7 +26,7 @@ En donde:
 
 `(b - a) * ((f(a) + 4 * f(media) + f(b)) / 6)`
 
-* Uniendo todo:
+* Completo:
 
 `def integracion(f: (Double => Double), a: Double, b: Double): Double = `
 
@@ -34,11 +34,11 @@ En donde:
 
   `(b - a) * ((f(a) + 4 * f(media) + f(b)) / 6)`
 
-* El siguiente paso van a ser los parámetros enviados:
+* El siguiente paso son los parámetros enviados:
 
 `val f: Double => Double = (x: Double) => (Función a ser enviada)`
 
-Donde `val f` es de **tipo Double => Double** debido a que recibe un valor de tipo Double, en este caso `x`. Devuelve el cálculo de la función que va a ser ingresada, el cual también es de tipo Double. Para comprender el procedimiento es importante tomar en cuenta que `x` va a ser reemplazado por cada uno de los valores de la función `integracion`
+Donde `val f` es de **tipo Double => Double** debido a que recibe un valor de tipo Double, en este caso `x` y devuelve el cálculo de la función que se define, el cual también es de tipo Double. Para comprender el procedimiento es importante reconocer que `x` es reemplazado por cada uno de los valores de la función `integracion`
 
 ## Ejemplo
 
@@ -46,15 +46,15 @@ Donde `val f` es de **tipo Double => Double** debido a que recibe un valor de ti
 
 `val f: Double => Double = (x: Double) => 1 / (1 + x * x)`
 
-`a` y `b` tomaran los límites de la integral, por tanto:
+`a` y `b` son los límites de la integral, por tanto:
 
 `a = 0; b = 1`
 
-* Con ellos calculamos la media:
+* Con ellos se calcula la media:
 
 `0 + 1 / 2 = 0.5`
 
-* Ingresamos los datos en el cuerpo de la función `integracion`:
+* Se ingresan los datos en el cuerpo de la función `integracion`:
 
   `(1 - 0) * ((f(0) + 4 * f(0.5) + f(1)) / 6)`
 
@@ -74,11 +74,11 @@ La función devuelve el resultado que en este caso es **0.783333**.
 
 ### Margen de Error
 
-Existen casos donde puede existir un margen de error, por ello tener una función para calcular este caso es de gran ayuda. Tomando en cuenta el valor esperado y el valor obtenido se puede realizar una resta que nos dara con este margen.
+Existen casos donde puede existir un margen de error, por ello tener una función que calcula este caso es de gran ayuda. Tomando en cuenta el valor esperado y el valor obtenido es posible una resta que obtendrá este margen.
 
 ![image](https://github.com/user-attachments/assets/0e5c7d8a-5034-4fad-8ce3-b6b9dd289536)
 
-La función `integracion` devuelve Double por tanto es deducible que los parámetros enviados serán de este mismo tipo.
+La función `integracion` devuelve Double por tanto se infiere que los parámetros enviados serán de este mismo tipo.
 
 * Codigo:
 
