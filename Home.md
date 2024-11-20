@@ -58,7 +58,7 @@ Ingresamos los datos en el cuerpo de la funcion `integracion`:
 
   `(1 - 0) * ((f(0) + 4 * f(0.5) + f(1)) / 6)`
 
-En esto momento son enviados los resultados hacia la función que hara cada uno de los cálculos, estos son `f(1)`, `f(0.5)`, `f(0)`. 
+En esto momento son enviados los resultados hacia la función que hara cada uno de los cálculos, estos son `f(0)`, `f(0.5)`, `f(1)`. 
 
 `val f: Double => Double = (x: Double) => 1 / (1 + 0 * 0) = 1`
 
