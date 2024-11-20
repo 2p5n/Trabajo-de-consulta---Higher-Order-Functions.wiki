@@ -14,7 +14,7 @@ Teniendo en cuenta esto, es importante tomar en cuenta antes de llevarla a códi
 2. ¿Cuáles son los parámetros que recibe la función? 
 * Los datos que recibe son una función de tipo Double => Double, junto con los parámetros a y b, que acompañan a la función siendo de tipo Double.
 
-Con esto podemos definir la función a la cual se le da el nombre de _integracion_:
+Con esto podemos definir la función a la cual se le da el nombre de `integracion`:
 
 `def integracion (f:(Double => Double), a: Double, b: Double): Double`
 
@@ -38,7 +38,7 @@ Por último, el cálculo del método numérico:
 
 `val f: Double => Double = (x: Double) => (Función a ser enviada)`
 
-Donde val f es de tipo Double => Double debido a que recibe un valor de tipo Double, en este caso x. Devuelve el cálculo de la función que va a ser ingresada, el cual también es de tipo Double. Para comprender el procedimiento es importante tomar en cuenta que x va a ser reemplazado por cada uno de los valores de la función _integracion_
+Donde `val f` es de tipo Double => Double debido a que recibe un valor de tipo Double, en este caso `x`. Devuelve el cálculo de la función que va a ser ingresada, el cual también es de tipo Double. Para comprender el procedimiento es importante tomar en cuenta que `x` va a ser reemplazado por cada uno de los valores de la función `integracion`
 
 ## Ejemplo
 
@@ -46,7 +46,7 @@ Donde val f es de tipo Double => Double debido a que recibe un valor de tipo Dou
 
 `val f: Double => Double = (x: Double) => 1 / (1 + x * x)`
 
-a y b tomaran los límites de la integral, por tanto:
+`a` y `b` tomaran los límites de la integral, por tanto:
 
 `a = 0; b = 1`
 
@@ -54,11 +54,11 @@ Con ellos calculamos la media:
 
 `0 + 1 / 2 = 0.5`
 
-Ingresamos los datos en el cuerpo de la funcion _integracion_:
+Ingresamos los datos en el cuerpo de la funcion `integracion`:
 
   `(1 - 0) * ((f(0) + 4 * f(0.5) + f(1)) / 6)`
 
-En esto momento son enviados los resultados hacia la función que hara cada uno de los cálculos, estos son f(1), f(0.5), f(0). 
+En esto momento son enviados los resultados hacia la función que hara cada uno de los cálculos, estos son `f(1)`, `f(0.5)`, `f(0)`. 
 
 `val f: Double => Double = (x: Double) => 1 / (1 + 0 * 0) = 1`
 
@@ -78,15 +78,15 @@ Existen casos donde puede existir un margen de error, por ello tener una funció
 
 ![image](https://github.com/user-attachments/assets/0e5c7d8a-5034-4fad-8ce3-b6b9dd289536)
 
-Sabemos que la función _integracion_ devuelve Double por tanto es deducible que los parámetros enviados serán de este mismo tipo.
+Sabemos que la función `integracion` devuelve Double por tanto es deducible que los parámetros enviados serán de este mismo tipo.
 
 * Transformando a codigo:
 
 `def error (valObtenido : Double, valEsperado: Double) : Double = (valEsperado - valObtenido).abs`
 
-Donde _abs_ es un método que ejerce el valor absoluto al resultado final.
+Donde `abs` es un método que ejerce el valor absoluto al resultado final.
 
-Definimos los valores para la ejecución de la función _error_
+Definimos los valores para la ejecución de la función `error`
 
 `val valEsperado = valor`
 
